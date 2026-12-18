@@ -1,0 +1,8 @@
+SZABIST ELECTION SUMMARY (2026-12-18 20:14:12)
+Registered Voters : 2
+Voters Who Voted  : 2
+Turnout           : 100.00%
+Total Valid Votes : 2
+Total Skips       : 0
+
+- president            | Valid: 2 | Skips: 0 | DECIDED

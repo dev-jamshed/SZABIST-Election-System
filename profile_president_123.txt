@@ -1,0 +1,6 @@
+=== SZABIST CANDIDATE PROFILE ===
+Position   : president
+CandidateID: 123
+Name       : Farhan
+Department : BSCS
+Manifesto  : Committed to serving SZABIST students.
